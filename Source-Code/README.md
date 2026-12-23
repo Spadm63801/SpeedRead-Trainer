@@ -1,20 +1,30 @@
-# Source-Code/
+# SpeedRead Trainer
 
-The Flutter application lives here. All `flutter` commands run from this folder.
+An offline-first Flutter app for practicing reading pace and checking what you
+retain. No account or network connection is required.
 
-```powershell
-cd Source-Code
+## Features
+
+- Adaptive guided and RSVP reading sessions with short comprehension quizzes
+- WPM, comprehension accuracy, and effective-WPM retention scoring
+- An offline library with Easy, Medium, and Hard passages
+- Schulte peripheral-vision drills and timed speed checkpoints
+- Daily goals, streaks, progress heatmap, pace trends, and skill insights
+- Material 3 light/dark/system themes and responsive layouts
+- Local progress and settings stored on-device with `shared_preferences`
+
+## Run locally
+
+```shell
 flutter pub get
-flutter run -d chrome --web-port=8080
-flutter run            # Android device / emulator
-flutter build apk --release
+flutter run
 ```
 
-## Starting a new project here
+## Verify
 
-If this folder is empty, scaffold the app in place:
-
-```powershell
-flutter create . --project-name <your_app> --org com.example --platforms=android,web
+```shell
+flutter analyze
+flutter test
 ```
 
+Android application ID: `com.speedread.speedread_trainer`.
