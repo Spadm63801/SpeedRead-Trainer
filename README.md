@@ -1,7 +1,8 @@
 # SpeedRead Trainer
 
-An offline-first Flutter app for training reading speed and comprehension,
-built from the Common-Template project scaffold.
+Offline-first Flutter app for guided speed-reading practice, comprehension
+quizzes, and progress tracking.
 
-See [Source-Code/README.md](./Source-Code/README.md) for features, setup, and
-verification instructions.
+The project is configured for Flutter web. See
+[Source-Code/README.md](./Source-Code/README.md) for features and local run
+instructions.
