@@ -31,8 +31,8 @@ Then open `http://127.0.0.1:8080/`.
 - `lib/state/`: app state and adaptive recommendation engine
 - `test/`: adaptive scoring, persistence, and widget tests
 
-The web host configuration is included. Android platform files are not
-included in this checkout.
+The GitHub Pages workflow deploys the web app only; it does not produce an
+Android package.
 
 The GitHub Actions workflow builds and deploys the Flutter web app to
 [GitHub Pages](https://spadm63801.github.io/SpeedRead-Trainer/) on pushes to

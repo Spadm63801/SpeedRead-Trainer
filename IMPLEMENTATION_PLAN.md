@@ -23,4 +23,5 @@ from that directory and open `http://127.0.0.1:8080/`.
 The GitHub Actions workflow builds the web app with the repository base path
 and deploys it to GitHub Pages on pushes to `main`.
 
-Android platform scaffolding and packaged APK/AAB outputs are not included.
+APK/AAB outputs are not committed; the Pages workflow publishes only the web
+build.
